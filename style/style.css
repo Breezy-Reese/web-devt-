@@ -1,0 +1,38 @@
+h1{
+    color: red;
+}
+p {
+    color: brown;
+    font-size: 20px;
+}
+#header-2{
+    color: blue;
+    text-decoration: underline;
+}
+.p-css {
+    font-weight: bold;
+    color: green;
+}
+
+*{
+    background-color: wheat;
+    font-family: Arial, Helvetica, sans-serif;
+    font-size: 30px;
+    font-weight: lighter;
+    text-align: left;
+    text-transform: sentence case;
+    letter-spacing: 5px;
+    line-height: 1.5;
+}
+
+.box-model{
+    width: 600px;
+    height: 400px;
+    background-color: red;
+    padding: 20px;
+}
+
+.box{
+    color: white;
+    
+}
